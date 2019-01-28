@@ -13,7 +13,7 @@ The bot's features:
 Here you will find step-by-step instructions to installing and running this bot on Windows and Linux. (Sorry OSX users, no wiki guide yet!)
 
 # Windows
-_1\. Install node.js from [here](https://nodejs.org/en/download/) and follow the instructions._
+_1\. Install node.js from [here](https://nodejs.org/en/download/) and follow the instructions._<br/>
 _2\. Clone the github repository or download from the releases page._
   ### First way:
   **Open cmd.exe**<br/>
