@@ -4,7 +4,7 @@
 **Welcome to the WrenchBot experience!**
 ***
 
-This isn't meant for ****real**** public use, so there won't be too much information on this wiki.
+This isn't meant for ****real**** public use so there won't be too much information on this wiki.
 
 The bot's features:
 * Commands
@@ -12,7 +12,7 @@ The bot's features:
 * I mean, what else is a bot supposed to do?
 ***
 
-Here you will find step-by-step instructions to installing and running this bot on Windows and Linux. (Sorry OSX users, no wiki guide yet!)
+Here you will find step-by-step instructions for installing and running this bot on Windows and Linux. (Sorry OSX users, no wiki guide yet!)
 
 # Windows
 
