@@ -1,3 +1,5 @@
+[newwinlogo]: http://i.stack.imgur.com/B8Zit.png
+
 # WrenchBot
 **Welcome to the WrenchBot experience!**
 ***
@@ -17,7 +19,7 @@ _1\. Install node.js from [here](https://nodejs.org/en/download/) and follow the
 _2\. Clone the github repository or download from the releases page._
   ### First way:
   **Open cmd.exe**<br/>
-  1\. Press ![Windows Key](https://i.imgur.com/tcnk6K3.png) + R.<br/>
+  1\. Press <kbd>![Windows Key][newwinlogo]</kbd>+<kbd>r</kbd><br/>
   2\. Type in "cmd.exe" and press enter.
   **Make a folder**<br/>
   1\. Type "cd DRIVELETTER:\\..\\..\\..\\<br/>
