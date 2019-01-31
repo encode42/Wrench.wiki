@@ -82,35 +82,39 @@ _4\. Launch the bot._<br/><br/>
       The way to open a terminal may differ depending on distro.
 
   **Install Node.js**<br/>
-  _Android_: 1\. Install "[Termux](https://termux.com/)" 2\. Type "`pkg install nodejs`"<br/>
-  _Arch Linux_: Type "`pacman -S nodejs npm`"<br/>
-  _CentOS_: 1\. Type "`curl -sL https://rpm.nodesource.com/setup_10.x | sudo bash -`" 2\. Type "`yum install nodejs`"<br/>
-  _Debian based_: Type "`apt install node`"<br/>
-  _FreeBSD_: Type "`pkg install node`"<br/>
-  _openSUSE_: Type "`zypper install nodejs4`"<br/>
+  _Pacman_: Type "`pacman -S nodejs npm`"<br/>
+  _Dnf_: Type "`dnf install nodejs`"<br/>
+  _Apt_: Type "`apt install node`"<br/>
+  _Pkg_: Type "`pkg install node`"<br/>
+  _Zypper_: Type "`zypper install nodejs4`"<br/>
 
-  If your distro isn't there, go [here](https://nodejs.org/en/download/package-manager/).<br/>
+  If your manager isn't there, go [here](https://nodejs.org/en/download/package-manager/).<br/>
   
   Note: Some users may need to type "`sudo`" before the command.<br/>
 
   **Install npm**<br/>
-  _All distros_: Type "`curl -L https://npmjs.org/install.sh | sudo sh`"<br/>
-  _Debian Based_: Type "`apt install npm`"<br/>
-
-  If that doesn't work, go [here](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git).<br/>
+  If npm did not install with Node.js, type "`curl -L https://npmjs.org/install.sh | sudo sh`"<br/>
 
   Note: Some users may need to type "`sudo`" before the command.<br/>
 
   **Update npm**<br/>
   1\. Type "`npm install npm@latest -g`"<br/>
 
+  **Install g++**<br/>
+  _Pacman_: Type "`pacman -Syu h++`"<br/>
+  _Dnf_: Type "`dnf install gcc-c++`"<br/>
+  _Apt_: Type "`apt-get install build-essential g++`"<br/>
+  _Pkg_: Type "`pkg install lang/gcc49`"<br/>
+  _Zypper_: Type "`zypper in gcc-c++`"<br/>
+
+  Note: Some users may need to type "`sudo`" before the command.<br/>
+
   **Install git**<br/>
-  _Android_: 1\. Install "[Termux](https://termux.com/)" 2\. Type "`pkg install git`"<br/>
-  _Arch Linux_: Type "`pacman -Syu git`"<br/>
-  _CentOS_: Type "`dnf install git-all`"<br/>
-  _Debian based_: Type "`apt install git-all`"<br/>
-  _FreeBSD_: Type "`pkg install git`"<br/>
-  _openSUSE_: Type "`zypper in git-core`"<br/>
+  _Pacman_: Type "`pacman -Syu git`"<br/>
+  _Dnf_: Type "`dnf install git-all`"<br/>
+  _Apt_: Type "`apt install git-all`"<br/>
+  _Pkg_: Type "`pkg install git`"<br/>
+  _Zypper_: Type "`zypper in git-core`"<br/>
 
   If your distro isn't there, go [here](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git).<br/>
 
