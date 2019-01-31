@@ -101,6 +101,9 @@ _4\. Launch the bot._<br/><br/>
 
   Note: Some users may need to type "`sudo`" before the command.<br/>
 
+  **Update npm**<br/>
+  1\. Type "`npm install npm@latest -g`"<br/>
+
   **Install git**<br/>
   _Android_: 1\. Install "[Termux](https://termux.com/)" 2\. Type "`pkg install git`"<br/>
   _Arch Linux_: Type "`pacman -Syu git`"<br/>
