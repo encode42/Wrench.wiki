@@ -109,8 +109,8 @@ _3\. Launch the bot._<br/><br/>
   2\. Type "`git config --global user.email EMAIL`"<br/>
 
   **Clone the repository**<br/>
-  1\. Type "`cd C:/../../../`"<br/>
-      (Replace "`C`" with your drive letter, and "`..`" with where you want the bot to be.)<br/>
+  1\. Type "`cd /../../../`"<br/>
+      (Replace "`/`" with your mount point, and "`..`" with where you want the bot to be.)<br/>
   2\. Type "`git clone https://github.com/Edude42/WrenchBot.git`"<br/>
   3\. Type "`cd WrenchBot`"<br/>
 
