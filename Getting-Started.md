@@ -95,6 +95,7 @@ _4\. Launch the bot._<br/><br/>
 
   **Install npm**<br/>
   _All distros_: Type "`curl -L https://npmjs.org/install.sh | sudo sh`"<br/>
+  _Debian Based_: Type "`apt install npm`"<br/>
 
   If that doesn't work, go [here](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git).<br/>
 
