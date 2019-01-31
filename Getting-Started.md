@@ -116,6 +116,6 @@ _3\. Launch the bot._<br/><br/>
 
   **Start the bot**<br/>
   1\. Follow instructions on how to get your auth key<br/>
-  2\. Type "`chmod +x ./StartBotLinux.sh`"<br/>
+  2\. Type "`chmod +x ./StartBotUnix.sh`"<br/>
   3\. Type "`StartBotLinux.sh`"<br/>
   The installer will automatically install npm modules and do some configuration.<br/><br/>
