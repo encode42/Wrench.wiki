@@ -100,6 +100,8 @@ _4\. Launch the bot._<br/><br/>
   **Update npm**<br/>
   1\. Type "`npm install npm@latest -g`"<br/>
 
+  Note: Some users may need to type "`sudo`" before the command.<br/>
+
   **Install g++**<br/>
   _Pacman_: Type "`pacman -Syu h++`"<br/>
   _Dnf_: Type "`dnf install gcc-c++`"<br/>
