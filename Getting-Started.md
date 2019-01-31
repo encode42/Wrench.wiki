@@ -73,7 +73,7 @@ _3\. Launch the bot._<br/>
 **Here's what we will be doing.**
 
 _1\. Install node.js from [here](https://nodejs.org/en/download/)._<br/>
-_2\. Install npm from [here](https://www.npmjs.com/get-npm/)._<br/
+_2\. Install npm from [here](https://www.npmjs.com/get-npm/)._<br/>
 _3\. Clone the github repository or download from the releases page._<br/>
 _4\. Launch the bot._<br/><br/>
 
