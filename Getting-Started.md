@@ -73,8 +73,9 @@ _3\. Launch the bot._<br/>
 **Here's what we will be doing.**
 
 _1\. Install node.js from [here](https://nodejs.org/en/download/)._<br/>
-_2\. Clone the github repository or download from the releases page._<br/>
-_3\. Launch the bot._<br/><br/>
+_2\. Install npm from [here](https://www.npmjs.com/get-npm/)._<br/
+_3\. Clone the github repository or download from the releases page._<br/>
+_4\. Launch the bot._<br/><br/>
 
   **Open a terminal**<br/>
   1\. Press <kbd>CTRL</kbd>+<kbd>ALT</kbd>+<kbd>T</kbd><br/>
@@ -90,6 +91,13 @@ _3\. Launch the bot._<br/><br/>
 
   If your distro isn't there, go [here](https://nodejs.org/en/download/package-manager/).<br/>
   
+  Note: Some users may need to type "`sudo`" before the command.<br/>
+
+  **Install npm**<br/>
+  _All distros_: Type "`curl -L https://npmjs.org/install.sh | sudo sh`"<br/>
+
+  If that doesn't work, go [here](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git).<br/>
+
   Note: Some users may need to type "`sudo`" before the command.<br/>
 
   **Install git**<br/>
